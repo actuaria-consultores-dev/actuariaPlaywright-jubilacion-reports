@@ -1,0 +1,16 @@
+[LOG] Using Firebase Production Services for environment: stage [10:55:41 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [10:55:42 PM]
+[LOG] trackEvent view_login {timestamp: 2026-12-10T22:55:43.818Z} [10:55:43 PM]
+[LOG] Using Firebase Production Services for environment: stage [10:55:45 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.1.0, build: 2026-12-10T22:52:48.086Z} [10:55:46 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [10:55:46 PM]
+[INFO] Versión del cliente {modulo: actas, version: 1.5.0, build: 2026-12-10T22:39:11.228Z} [10:55:47 PM]
+❌ CONSOLE ERROR: AxiosError$1
+❌ CONSOLE ERROR: AxiosError$1
+[LOG] trackEvent navia_ofrecimiento {accion: ofrecido, motivo: errorRepetido} [10:56:20 PM]
+
+⚠️  1 error(s) detected during test execution:
+  1. AxiosError$1
+
+⚠️  1 error(s) detected during test execution:
+  1. AxiosError$1

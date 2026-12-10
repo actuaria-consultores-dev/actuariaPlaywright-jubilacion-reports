@@ -1,0 +1,26 @@
+[LOG] Using Firebase Production Services for environment: stage [11:03:01 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [11:03:01 PM]
+[LOG] trackEvent view_login {timestamp: 2026-12-10T23:03:03.060Z} [11:03:03 PM]
+[LOG] Using Firebase Production Services for environment: stage [11:03:04 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.1.0, build: 2026-12-10T22:52:48.086Z} [11:03:05 PM]
+[LOG] Using Firebase Production Services for environment: stage [11:03:06 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.1.0, build: 2026-12-10T22:52:48.086Z} [11:03:07 PM]
+[INFO] Versión del cliente {modulo: actas, version: 1.5.0, build: 2026-12-10T22:39:11.228Z} [11:03:08 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [11:03:08 PM]
+[LOG] Using Firebase Production Services for environment: stage [11:03:09 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.1.0, build: 2026-12-10T22:52:48.086Z} [11:03:10 PM]
+[INFO] Versión del cliente {modulo: actas, version: 1.5.0, build: 2026-12-10T22:39:11.228Z} [11:03:11 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [11:03:11 PM]
+[LOG] Using Firebase Production Services for environment: stage [11:03:12 PM]
+[INFO] Versión del cliente {modulo: host, version: 2.1.0, build: 2026-12-10T22:52:48.086Z} [11:03:13 PM]
+[WARNING] [PostHog.js] Events are being dropped because the user agent looks like a bot. Set `opt_out_useragent_filter: true` to capture them, e.g. in end-to-end tests. Note that logs from `captureLog` are not subject to this filter. [11:03:14 PM]
+[INFO] Versión del cliente {modulo: actas, version: 1.5.0, build: 2026-12-10T22:39:11.228Z} [11:03:14 PM]
+❌ CONSOLE ERROR: {message: Internal Server Error, status: 500, details: Object}
+❌ CONSOLE ERROR: {message: Internal Server Error, status: 500, details: Object}
+[LOG] trackEvent navia_ofrecimiento {accion: ofrecido, motivo: falloDelServidor} [11:03:14 PM]
+
+⚠️  1 error(s) detected during test execution:
+  1. {message: Internal Server Error, status: 500, details: Object}
+
+⚠️  1 error(s) detected during test execution:
+  1. {message: Internal Server Error, status: 500, details: Object}
